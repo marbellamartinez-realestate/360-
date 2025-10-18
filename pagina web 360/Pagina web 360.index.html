@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vende las 24 Horas | Marketing M Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Animación del botón */
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      25% { transform: scale(1.1); }
+      40% { transform: scale(1); }
+      60% { transform: scale(1.1); }
+    }
+    .heartbeat {
+      animation: heartbeat 1.5s infinite;
+    }
+
+    /* Scroll Reveal */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 1s ease;
+    }
+    [data-reveal].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Hover Cards */
+    .hover-card:hover {
+      transform: translateY(-5px) scale(1.05);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      border-color: #2563eb;
+      transition: all 0.4s ease;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body class="bg-black text-gray-100 font-sans tracking-wide">
+
+  <!-- HERO -->
+  <section class="min-h-screen flex flex-col md:flex-row items-center justify-center px-6 py-20" data-reveal>
+    <div class="md:w-1/2 text-center md:text-left space-y-8">
+      <h1 class="text-5xl md:text-6xl font-extrabold leading-tight text-white">
+        VENDE LAS <span class="text-blue-500">24 HORAS</span>
+      </h1>
+      <p class="text-lg text-gray-300 max-w-md">
+        Convierte cada visita en una oportunidad de venta con estrategias digitales que trabajan incluso cuando tú descansas.
+      </p>
+      <a href="https://calendar.google.com/"
+         target="_blank"
+         class="heartbeat inline-block bg-blue-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-blue-700 transition">
+         📅 Reunión Estratégica
+      </a>
+    </div>
+    <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center">
+      <img src="https://images.unsplash.com/photo-1600585154084-4e5fe7c391a5?auto=format&fit=crop&w=900&q=80"
+           alt="Tour Virtual 360"
+           class="rounded-2xl w-full max-w-lg shadow-2xl border border-gray-800 hover:scale-105 transition">
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2 -->
+  <section class="py-20 bg-neutral-900 px-6" data-reveal>
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-4xl font-bold mb-6 text-white">Vende las 24 horas</h2>
+        <p class="text-lg text-gray-300 leading-relaxed mb-8">
+          Un recorrido virtual 360° permite que tus clientes exploren tu negocio desde cualquier lugar y en cualquier momento.
+          Mejora tu presencia en Google, genera más confianza y destaca frente a la competencia con una experiencia visual interactiva y profesional.
+        </p>
+        <a href="#tours"
+           class="inline-block bg-blue-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-blue-700 transition">
+          🚀 Ver Tours Virtuales
+        </a>
+      </div>
+
+      <!-- Reemplazo con tus tours -->
+      <div class="flex flex-col space-y-8">
+        <div onclick="window.open('https://kuula.co/share/collection/7lshj', '_blank')"
+             class="cursor-pointer rounded-xl overflow-hidden border border-gray-800 hover:border-blue-600 transition">
+          <iframe width="100%" height="300" frameborder="0"
+                  allow="xr-spatial-tracking; gyroscope; accelerometer"
+                  allowfullscreen scrolling="no"
+                  src="https://kuula.co/share/collection/7lshj?logo=1&info=1&fs=1&vr=0&sd=1&thumbs=1"></iframe>
+        </div>
+        <div onclick="window.open('https://kuula.co/share/collection/7kvZ8', '_blank')"
+             class="cursor-pointer rounded-xl overflow-hidden border border-gray-800 hover:border-blue-600 transition">
+          <iframe width="100%" height="300" frameborder="0"
+                  allow="xr-spatial-tracking; gyroscope; accelerometer"
+                  allowfullscreen scrolling="no"
+                  src="https://kuula.co/share/collection/7kvZ8?logo=1&info=1&fs=1&vr=0&sd=1&thumbs=1"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOURS PRINCIPALES -->
+  <section id="tours" class="py-20 bg-black px-6" data-reveal>
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-12 text-white">Explora Nuestros Tours 360°</h2>
+      <div class="space-y-12">
+        <iframe width="100%" height="640" frameborder="0"
+                allow="xr-spatial-tracking; gyroscope; accelerometer" allowfullscreen scrolling="no"
+                src="https://kuula.co/share/h8L1p?logo=1&info=1&fs=1&vr=0&sd=1&thumbs=1"
+                class="rounded-xl shadow-lg border border-gray-800"></iframe>
+        <iframe width="100%" height="640" frameborder="0"
+                allow="xr-spatial-tracking; gyroscope; accelerometer" allowfullscreen scrolling="no"
+                src="https://kuula.co/share/5K9S1?logo=1&info=1&fs=1&vr=0&sd=1&thumbs=1"
+                class="rounded-xl shadow-lg border border-gray-800"></iframe>
+        <iframe width="100%" height="640" frameborder="0"
+                allow="xr-spatial-tracking; gyroscope; accelerometer" allowfullscreen scrolling="no"
+                src="https://kuula.co/share/NryVB?logo=1&info=1&fs=1&vr=0&sd=1&thumbs=1"
+                class="rounded-xl shadow-lg border border-gray-800"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="py-20 bg-neutral-900 px-6" data-reveal>
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-10 text-white">Nuestros Servicios</h2>
+      <p class="text-lg mb-12 max-w-3xl mx-auto text-gray-300">
+        Cada servicio está diseñado para posicionarte, generar confianza y ayudarte a vender las 24 horas.
+      </p>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+        <div class="hover-card bg-black border border-gray-800 rounded-xl p-6 transition text-left">
+          <h3 class="font-bold text-xl mb-3 text-blue-400">🏙️ Tour 360°</h3>
+          <p class="text-gray-300">Recorridos virtuales inmersivos que cautivan a tus clientes desde cualquier dispositivo.</p>
+        </div>
+        <div class="hover-card bg-black border border-gray-800 rounded-xl p-6 transition text-left">
+          <h3 class="font-bold text-xl mb-3 text-blue-400">🚁 Fotografía Aérea</h3>
+          <p class="text-gray-300">Tomas con dron que elevan la percepción de tu marca y tus propiedades.</p>
+        </div>
+        <div class="hover-card bg-black border border-gray-800 rounded-xl p-6 transition text-left">
+          <h3 class="font-bold text-xl mb-3 text-blue-400">🏠 Fotografía Inmobiliaria</h3>
+          <p class="text-gray-300">Imágenes de alto impacto que aumentan el interés y aceleran las ventas.</p>
+        </div>
+        <div class="hover-card bg-black border border-gray-800 rounded-xl p-6 transition text-left">
+          <h3 class="font-bold text-xl mb-3 text-blue-400">🎬 Edición de Video</h3>
+          <p class="text-gray-300">Transformamos tus ideas en contenido audiovisual profesional y persuasivo.</p>
+        </div>
+        <div class="hover-card bg-black border border-gray-800 rounded-xl p-6 transition text-left">
+          <h3 class="font-bold text-xl mb-3 text-blue-400">💻 Páginas Web</h3>
+          <p class="text-gray-300">Desarrollos optimizados para que cada visitante se convierta en cliente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="py-20 bg-black px-6" data-reveal>
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-12 text-white">Qué dicen nuestros clientes</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-neutral-900 p-6 rounded-xl border border-gray-800">
+          <p class="italic text-gray-300 mb-3">"Gracias a su recorrido virtual vendimos más rápido nuestra propiedad."</p>
+          <div class="text-yellow-400 text-xl mb-2">★★★★★</div>
+          <p class="font-semibold">— Ana G.</p>
+        </div>
+        <div class="bg-neutral-900 p-6 rounded-xl border border-gray-800">
+          <p class="italic text-gray-300 mb-3">"Las fotos aéreas fueron impresionantes. ¡Gran equipo!"</p>
+          <div class="text-yellow-400 text-xl mb-2">★★★★★</div>
+          <p class="font-semibold">— Carlos M.</p>
+        </div>
+        <div class="bg-neutral-900 p-6 rounded-xl border border-gray-800">
+          <p class="italic text-gray-300 mb-3">"Mi sitio web quedó increíble. Profesionalismo total."</p>
+          <div class="text-yellow-400 text-xl mb-2">★★★★★</div>
+          <p class="font-semibold">— Sofía R.</p>
+        </div>
+        <div class="bg-neutral-900 p-6 rounded-xl border border-gray-800">
+          <p class="italic text-gray-300 mb-3">"Creativos, rápidos y con gran atención al detalle."</p>
+          <div class="text-yellow-400 text-xl mb-2">★★★★★</div>
+          <p class="font-semibold">— Luis P.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALENDARIO -->
+  <section class="py-20 bg-neutral-900 px-6 text-center" data-reveal>
+    <h2 class="text-4xl font-bold mb-10 text-white">Agenda tu Reunión Estratégica</h2>
+    <iframe src="https://calendar.google.com/calendar/embed?src=es.mexican%23holiday%40group.v.calendar.google.com"
+            class="w-full max-w-4xl mx-auto h-[600px] rounded-xl border border-gray-800 shadow-lg"></iframe>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-gray-400 py-10 text-center border-t border-gray-800">
+    <p class="mb-4 text-lg font-semibold text-white">Síguenos en nuestras redes</p>
+    <div class="flex justify-center space-x-6 mb-6">
+      <a href="https://www.facebook.com/profile.php?id=61570562496108" target="_blank" class="hover:text-blue-400 text-xl">Facebook</a>
+    </div>
+    <p class="text-sm text-gray-500">© 2025 Marketing M Studio. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    // Scroll Reveal Script
+    const reveals = document.querySelectorAll("[data-reveal]");
+    const revealOnScroll = () => {
+      reveals.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) el.classList.add("visible");
+      });
+    };
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+  </script>
+</body>
+</html>
+
+
